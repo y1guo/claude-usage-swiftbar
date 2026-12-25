@@ -1,5 +1,17 @@
 # Claude Code usage in the macOS menu bar
 
+> [!IMPORTANT]
+> **This plugin is no longer being developed. Use [CodexBar](https://github.com/steipete/CodexBar) instead.**
+>
+> CodexBar is a free, native menu bar app that shows Claude and Codex limits,
+> reset countdowns and usage history. It needs macOS 14 or later:
+>
+> ```sh
+> brew install --cask codexbar
+> ```
+>
+> The documentation below is kept for people who still use this plugin.
+
 A single [SwiftBar](https://swiftbar.app/) plugin showing Claude Code's rate-limit
 utilization, kept deliberately narrow because the menu bar is crowded:
 
